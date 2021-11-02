@@ -33,3 +33,7 @@ O **corpo**, por sua vez, vai conter descrições mais precisas do que está con
 O **rodapé** restringe-se às alterações de estado via smart commit, como resoluções de estado de issues, e.g. ‘resolves issue #312’.
 
 E se existir uma mudança drástica que quebrará funcionalidades, você **DEVE** (sim, em caixa alta) marcar no body com ‘**BREAKING CHANGE**’ (sim, em caixa alta) e explicar as razões que levaram a essa marcação.
+
+Fontes: 
+https://blog.cubos.io/que-tal-comecar-a-usar-commits-semanticos/#
+https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716
